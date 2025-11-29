@@ -23,7 +23,6 @@ Get roasted based on your Spotify listening history! A fun web application that 
 - **UI Components**: 
   - Radix UI primitives
   - Custom animated components
-  - Face detection with face-api.js
 
 ### Backend
 - **Runtime**: Node.js
